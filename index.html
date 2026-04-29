@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>라라마켓</title>
+
+    <!-- CSS link -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font link -->
+    <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+
+    <!-- remixicon cdn -->
+    <link href="
+    https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.min.css" rel="stylesheet">
+
+    <!-- Favicon -->
+    <link rel="icon" href="images/favicon.png">
+
+
+
+</head>
+<body>
+
+    <!-- 헤더 섹션 -->
+    <header class="header">
+
+        <div class="header-logo">
+            <a href="#">
+                <img src="images/logo.png" alt="logo">
+            </a>
+        </div>
+
+        <nav class="header-menu">
+            <a href="#">홈</a>
+            <a href="#">브랜드 소개</a>
+            <a href="#">베스트상품</a>
+            <a href="#">고객센터</a>
+
+            <div class="dropdown">
+                <button class="dropdown-toggle">
+                    <i class="ri-user-line"></i>
+                </button>
+
+                <div class="dropdown-menu">
+                    <a href="#" class="dropdown-item">내 정보 관리</a>
+                    <a href="#" class="dropdown-item">주문 내역</a>
+                    <a href="#" class="dropdown-item">장바구니</a>
+                    <a href="#" class="dropdown-item">로그아웃</a>
+                </div>
+
+
+            </div>
+        </nav>
+
+    </header>
+
+
+    <!-- 메인 히어로(베너) -->
+    <section class="section section-hero">
+
+        <div class="container">
+
+            <h2 class="section-title">여름 한정 특가 이벤트</h2>
+            <p class="section-subtitle">지금 구매하면 최대 50% 할인! 인기 상품을 놓치지 마세요.</p>
+
+            <div class="section-buttons">
+                <button class="btn-main">특가 상품 보기</button>
+                <button class="btn-main">이벤트 자세히 보기</button>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Main  부분(헤더, hero, footer 제와한 메인 영역) -->
+    <main>
+
+        <!-- 주요 특징 -->
+        <section class="section section-features">
+
+            <!-- section title -->
+            <h2 class="section-title">라라메켓만의 특징</h2>
+            <p class="section-subtitle">고객님께 꼭 필요한 편리함과 감각적인 경험을 제공합니다.</p>
+
+            <!-- 카드 리스트 -->
+             <div class="feature-list">
+
+                <div class="feature-card">
+                    <span class="feature-card-icon">
+                        <i class="ri-smartphone-line"></i>
+                    </span>
+                    <h3 class="feature-card-title">모든 기기 완벽 지원</h3>
+                    <p class="feature-card-desc">스마트폰, 태블릿, PC에서 언제든지 쉽고 빠르게 쇼핑하세요.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-card-icon">
+                        <i class="ri-flashlight-line"></i>
+                    </span>
+                    <h3 class="feature-card-title">빠른 배송 서비스</h3>
+                    <p class="feature-card-desc">오늘 주문하면 내일 도착! 전국 어디든 신속하게 배송해드립니다.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span class="feature-card-icon">
+                        <i class="ri-paint-brush-line"></i>
+                    </span>
+                    <h3 class="feature-card-title">감각적인 디자인</h3>
+                    <p class="feature-card-desc">깔끔하고 세련된 디자인으로 쇼핑이 더 즐거워집니다.</p>
+                </div>
+
+             </div>
+
+
+
+        </section>
+
+
+        <!-- 상품 카드 리스트 -->
+        <section class="section section-product">
+
+            <h2 class="section-title">오늘의 추천 상품</h2>
+
+            <div class="card-list">
+
+                <div class="card">
+                    <span class="card-badge card-badge-new">신상품</span>
+                    <img src="images/clothes1.jpeg" alt="신상품 이미지">
+                    <h3 class="card-title">썸머 린넨 셔츠</h3>
+                    <p class="card-desc">₩29,000</p>
+                    <button class="card-button">장바구니 담기</button>
+                </div>
+
+                <div class="card">
+                    <span class="card-badge card-badge-best">베스트</span>
+                    <img src="images/clothes2.jpeg" alt="베스트 이미지">
+                    <h3 class="card-title">쿨링 반팔 티셔츠</h3>
+                    <p class="card-desc">₩39,000</p>
+                    <button class="card-button">장바구니 담기</button>
+                </div>
+
+                <div class="card">
+                    <img src="images/clothes3.jpeg" alt="청바지 이미지">
+                    <h3 class="card-title">에센셜 데님 팬츠</h3>
+                    <p class="card-desc">₩49,000</p>
+                    <button class="card-button">장바구니 담기</button>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 뱃지 리스트 -->
+         <section class="section section-badge">
+
+            <h2 class="section-title">실시간 알림</h2>
+
+            <div class="badge-list">
+
+                <!-- control + command+ space bar = 이모티콘 -->
+                <div class="badge-item">
+                    <div class="badge-item-icon">🔔</div>
+                    <div class="badge-item-num">5</div>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-item-icon">💬</div>
+                    <div class="badge-item-num">12</div>
+                </div>
+                <div class="badge-item">
+                    <div class="badge-item-icon">📧</div>
+                    <div class="badge-item-num">99+</div>
+                </div>
+
+            </div>
+
+            <p class="section-subtitle">새로운 소식과 문의 답변을 바로 확인하세요!</p>
+
+
+         </section>
+
+
+         <!-- 이미지 오버레이 -->
+          <section class="section section-overlay">
+
+            <h2 class="section-title">오늘의 스타일 제안</h2>
+
+            <div class="overlay-box">
+
+                <img src="images/clothes4.jpeg" alt="여름 스타일 이미지">
+
+                <div class="overlay">
+
+                    <h3 class="overlay-title">썸머 컬렉션</h3>
+
+                    <p class="overlay-desc">시원한 여름 신상, 지금 만나보세요!</p>
+
+                    <div class="section-buttons">
+                        <button class="btn-main">신상품 보기</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+          </section>
+
+
+          <!-- 별점 UI -->
+          <section class="section section-rating">
+
+            <h2 class="section-title">실제 고객 후기</h2>
+
+            <div class="rating">
+                <span class="rating-score">"정말 만족스러워요!"</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9733;</span>
+                <span class="rating-score">5.0 / 5</span>
+            </div>
+
+            <div class="rating">
+                <span class="rating-score">"배송이 빨라서 좋아요"</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9734;</span>
+                <span class="rating-score">4.5 / 5</span>
+            </div>
+
+            <div class="rating">
+                <span class="rating-score">"디자인이 예쁘고 착용감도 좋아요"</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9733;</span>
+                <span class="star">&#9734;</span>
+                <span class="star">&#9734;</span>
+                <span class="rating-score">3.0 / 5</span>
+            </div>
+
+
+          </section>
+
+
+
+    </main>
+
+
+    <!-- Footer 푸터 -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- logo -->
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="logo">
+            </div>
+
+            <!-- menu -->
+            <div class="footer-menu">
+                <a href="#">개인정보 처리방침</a>
+                <a href="#">이용약관</a>
+                <a href="#">고객센터</a>
+                <a href="#"><i class="ri-instagram-fill"></i></a>
+                <a href="#"><i class="ri-twitter-fill"></i></a>
+                <a href="#"><i class="ri-youtube-fill"></i></a>
+            </div>
+
+            <!-- copyright -->
+             <div class="footer-copyright">
+               &copy; 2025 라라마켓. All rights reserved.
+             </div>
+
+        </div>
+
+    </footer>
+
+
+
+
+    
+</body>
+</html>
